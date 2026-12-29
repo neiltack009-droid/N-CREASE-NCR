@@ -80,7 +80,7 @@
           </sc-if>
           <div style="font-size:17px;font-weight:600;">{{ productPrice }}</div>
 
-          <div style="border:1px solid rgba(10, 143, 135,0.25);background:#FFFFFF;padding:16px 18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="border:1px solid rgba(227, 10, 10,0.25);background:#FFFFFF;padding:16px 18px;display:flex;flex-direction:column;gap:10px;">
             <sc-if value="{{ hasColorOptions }}" hint-placeholder-val="{{ false }}">
               <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
                 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(14,14,13,0.5);font-weight:600;white-space:nowrap;">{{ T_colorLabel }}</div>
@@ -101,8 +101,8 @@
               <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:rgba(14,14,13,0.75);">{{ T_soldOutSize }}</div>
             </sc-if>
             <sc-if value="{{ isOversizedFit }}" hint-placeholder-val="{{ false }}">
-              <div style="display:flex;flex-direction:column;gap:4px;border-left:2px solid rgba(10, 143, 135,0.35);padding:2px 0 2px 12px;">
-                <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#0A8F87;">{{ T_oversizedTitle }}</div>
+              <div style="display:flex;flex-direction:column;gap:4px;border-left:2px solid rgba(227, 10, 10,0.35);padding:2px 0 2px 12px;">
+                <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#E30A0A;">{{ T_oversizedTitle }}</div>
                 <div style="font-size:12px;line-height:1.6;color:rgba(14,14,13,0.6);">{{ T_oversizedNote }}</div>
               </div>
             </sc-if>
@@ -111,11 +111,11 @@
                 <div style="font-size:12px;color:rgba(14,14,13,0.6);">{{ T_yourSizeIs }} <strong style="color:#0E0E0D;">{{ selectedSize }}</strong></div>
               </sc-if>
               <sc-if value="{{ sizeChartAvailable }}" hint-placeholder-val="{{ true }}">
-                <button onClick="{{ openChart }}" style="background:none;border:0;padding:0;cursor:pointer;font-family:inherit;font-size:11px;letter-spacing:0.02em;color:#0A8F87;text-decoration:underline;width:fit-content;">{{ T_sizeChartBelow }}</button>
+                <button onClick="{{ openChart }}" style="background:none;border:0;padding:0;cursor:pointer;font-family:inherit;font-size:11px;letter-spacing:0.02em;color:#E30A0A;text-decoration:underline;width:fit-content;">{{ T_sizeChartBelow }}</button>
               </sc-if>
             </div>
             <button onClick="{{ onCustomAddToCart }}" disabled="{{ addToCartDisabled }}" style="{{ customAddToCartStyle }}">{{ customAddToCartLabel }}</button>
-            <div style="display:flex;flex-direction:column;gap:4px;font-size:12px;color:rgba(14,14,13,0.6);"><div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;background:#0A8F87;flex:none;"></div>{{ T_delivery }}</div><div style="padding-left:14px;">{{ T_freeShip }}</div></div>
+            <div style="display:flex;flex-direction:column;gap:4px;font-size:12px;color:rgba(14,14,13,0.6);"><div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;background:#E30A0A;flex:none;"></div>{{ T_delivery }}</div><div style="padding-left:14px;">{{ T_freeShip }}</div></div>
           </div>
           </div>
 
@@ -213,7 +213,7 @@
             </div>
           </sc-if>
           <sc-if value="{{ showThanks }}" hint-placeholder-val="{{ false }}">
-            <div style="padding:16px 32px;border:1px solid #0A8F87;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;">{{ T_thanksInput }}</div>
+            <div style="padding:16px 32px;border:1px solid #E30A0A;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;">{{ T_thanksInput }}</div>
           </sc-if>
         </sc-if>
 
@@ -229,7 +229,7 @@
 <sc-if value="{{ showAddedModal }}" hint-placeholder-val="{{ false }}">
   <div style="position:fixed;inset:0;background:rgba(14,14,13,0.55);display:flex;align-items:center;justify-content:center;padding:24px;z-index:300;">
     <div style="background:#FFFFFF;max-width:420px;width:100%;padding:34px 28px;display:flex;flex-direction:column;gap:16px;text-align:center;animation:modalIn 0.35s ease;">
-      <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#0A8F87;font-weight:600;">{{ T_addedTitle }}</div>
+      <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#E30A0A;font-weight:600;">{{ T_addedTitle }}</div>
       <div style="font-family:'Anton',sans-serif;font-style:italic;font-weight:400;font-size:26px;line-height:1.1;">{{ productName }}</div>
       <div style="font-size:13px;color:rgba(14,14,13,0.6);">{{ addedLine }}</div>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
@@ -1000,8 +1000,8 @@ class Component extends DCLogic {
         var selected = self.state.selectedSize === sizeLabel;
         var v = self.variantFor(sizeLabel, self.state.selectedColor);
         var sizeSoldOut = !v || v.available === false;
-        var base = 'padding:16px 8px;font-size:14px;font-weight:600;text-align:center;border:1px solid rgba(10, 143, 135,0.3);transition:all 0.2s ease;min-height:52px;';
-        var look = selected ? 'background:#0A8F87;color:#FFFFFF;border-color:#0A8F87;' : 'background:#FFFFFF;color:#0E0E0D;';
+        var base = 'padding:16px 8px;font-size:14px;font-weight:600;text-align:center;border:1px solid rgba(227, 10, 10,0.3);transition:all 0.2s ease;min-height:52px;';
+        var look = selected ? 'background:#E30A0A;color:#FFFFFF;border-color:#E30A0A;' : 'background:#FFFFFF;color:#0E0E0D;';
         // Sold out stays visible AND selectable so shoppers can see the size
         // exists — only adding it to the cart is blocked.
         if (sizeSoldOut) look += 'text-decoration:line-through;' + (selected ? '' : 'opacity:0.5;');

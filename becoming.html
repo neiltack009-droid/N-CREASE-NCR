@@ -22,7 +22,7 @@
     body{margin:0;background:#F7F6F2;color:#0E0E0D;font-family:'Inter',sans-serif;}
     *{box-sizing:border-box;}
     a{color:#0E0E0D;text-decoration:none;}
-    a:hover{color:#0A8F87;}
+    a:hover{color:#E30A0A;}
     input::placeholder{color:rgba(14,14,13,0.5);}
     @media (max-width:1100px){ [data-wall-hint]{display:none !important;} }
     @media (max-width:640px){
@@ -92,13 +92,13 @@
   <div data-wall-composer="" style="position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:calc(100% - 24px);max-width:620px;z-index:20;background:#FFFFFF;border:1px solid #0E0E0D;padding:18px 20px;">
     <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-6px 0 6px;">
       <div style="display:flex;align-items:center;gap:10px;">
-        <div style="width:6px;height:6px;background:#0A8F87;"></div>
+        <div style="width:6px;height:6px;background:#E30A0A;"></div>
         <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;font-weight:700;color:#0E0E0D;">The Wall</div>
         <sc-if value="{{ collapsed }}" hint-placeholder-val="{{ false }}">
           <div data-wall-sub="" style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#5E5E58;">· What are you becoming?</div>
         </sc-if>
       </div>
-      <button type="button" onClick="{{ toggleCollapse }}" aria-expanded="{{ expanded }}" style="flex:0 0 auto;min-height:36px;padding:0 0 0 12px;border:none;background:none;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#0E0E0D;cursor:pointer;white-space:nowrap;" style-hover="color:#0A8F87;">{{ collapseLabel }}</button>
+      <button type="button" onClick="{{ toggleCollapse }}" aria-expanded="{{ expanded }}" style="flex:0 0 auto;min-height:36px;padding:0 0 0 12px;border:none;background:none;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#0E0E0D;cursor:pointer;white-space:nowrap;" style-hover="color:#E30A0A;">{{ collapseLabel }}</button>
     </div>
     <sc-if value="{{ showForm }}" hint-placeholder-val="{{ true }}">
       <form onSubmit="{{ onSubmit }}" style="position:relative;display:flex;flex-direction:column;gap:10px;margin:0;">
@@ -115,7 +115,7 @@
           <sc-if value="{{ noDraft }}" hint-placeholder-val="{{ true }}">
             <div style="flex:1 1 auto;font-size:13px;line-height:1.55;color:#5E5E58;text-wrap:pretty;">A shared wall for everyone who's still working on themselves. Become part of it — write your goal down and start working on it. You don't have to tell us who you are, only what you're becoming.</div>
           </sc-if>
-          <button data-wall-btn="" type="submit" disabled="{{ sending }}" style="flex:0 0 auto;margin-left:auto;min-height:48px;padding:0 22px;border:none;background:#0E0E0D;color:#F7F6F2;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;cursor:pointer;white-space:nowrap;transition:background 0.3s ease;" style-hover="background:#0A8F87;">{{ btnLabel }}</button>
+          <button data-wall-btn="" type="submit" disabled="{{ sending }}" style="flex:0 0 auto;margin-left:auto;min-height:48px;padding:0 22px;border:none;background:#0E0E0D;color:#F7F6F2;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;cursor:pointer;white-space:nowrap;transition:background 0.3s ease;" style-hover="background:#E30A0A;">{{ btnLabel }}</button>
         </div>
         <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}">
           <div role="status" style="font-size:13px;line-height:1.5;color:#8A2A22;">{{ err }}</div>
@@ -126,12 +126,12 @@
       <div style="display:flex;flex-direction:column;gap:12px;">
         <div style="font-family:'Anton',sans-serif;font-style:italic;font-size:clamp(24px,4vw,32px);line-height:1.05;color:#0E0E0D;">YOUR WORDS ARE ON THE WALL.</div>
         <div style="display:flex;align-items:center;gap:10px;">
-          <div style="width:6px;height:6px;background:#0A8F87;"></div>
+          <div style="width:6px;height:6px;background:#E30A0A;"></div>
           <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;font-weight:600;color:#0E0E0D;">Keep becoming.</div>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:6px;">
-          <button type="button" onClick="{{ openShare }}" style="min-height:48px;padding:0 22px;border:none;background:#0E0E0D;color:#F7F6F2;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;cursor:pointer;" style-hover="background:#0A8F87;">Make it a story →</button>
-          <button type="button" onClick="{{ findMine }}" style="min-height:44px;padding:0;border:none;background:none;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#0E0E0D;cursor:pointer;border-bottom:1px solid transparent;" style-hover="color:#0A8F87;">Find mine</button>
+          <button type="button" onClick="{{ openShare }}" style="min-height:48px;padding:0 22px;border:none;background:#0E0E0D;color:#F7F6F2;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;cursor:pointer;" style-hover="background:#E30A0A;">Make it a story →</button>
+          <button type="button" onClick="{{ findMine }}" style="min-height:44px;padding:0;border:none;background:none;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#0E0E0D;cursor:pointer;border-bottom:1px solid transparent;" style-hover="color:#E30A0A;">Find mine</button>
           <button type="button" onClick="{{ writeAgain }}" style="min-height:44px;padding:0;border:none;background:none;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#5E5E58;cursor:pointer;" style-hover="color:#0E0E0D;">Write another</button>
         </div>
       </div>
@@ -168,7 +168,7 @@
   <div onClick="{{ closeShareBg }}" style="position:fixed;inset:0;z-index:300;background:rgba(14,14,13,0.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;">
     <div style="width:min(340px,76vw,calc((100svh - 190px) * 0.5625));aspect-ratio:9/16;background:#F7F6F2;position:relative;overflow:hidden;container-type:inline-size;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:15cqw 8cqw 12cqw;text-align:center;">
       <div style="display:flex;flex-direction:column;align-items:center;gap:3cqw;">
-        <div style="width:1.4cqw;height:1.4cqw;background:#0A8F87;"></div>
+        <div style="width:1.4cqw;height:1.4cqw;background:#E30A0A;"></div>
         <div style="font-family:'Inter',sans-serif;font-weight:600;font-size:2.7cqw;letter-spacing:0.36em;color:#0E0E0D;">WHAT I'M BECOMING</div>
       </div>
       <div style="display:flex;flex-direction:column;align-items:center;gap:2cqw;transform:rotate({{ storyRot }});">
@@ -229,7 +229,7 @@ class Component extends DCLogic {
   ];
   // ballpoint blue, black felt, graphite, N-CREASE teal, oxblood
   // + burnt orange, forest green, violet
-  INKS = ['#1F2F6E', '#141412', '#56564F', '#0A8F87', '#7C2A22', '#C2571A', '#2E6B3A', '#6A3D8F'];
+  INKS = ['#1F2F6E', '#141412', '#56564F', '#E30A0A', '#7C2A22', '#C2571A', '#2E6B3A', '#6A3D8F'];
   INK_W = [0.28, 0.28, 0.16, 0.08, 0.06, 0.05, 0.05, 0.04];
   SEED_INKS = [3, 5, 0, 7, 6, 4, 1, 5, 3, 0, 7, 6];
   // Starter thoughts pinned left/right of the question (world px); the rest scatter above/below.
@@ -799,7 +799,7 @@ class Component extends DCLogic {
       g.font = (oh.w || 400) + ' ' + Math.round(Math.max(28, Math.min(58, o.st.sz * 0.9))) + 'px "' + oh.f + '"';
       g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(o.st.u ? o.text.toUpperCase() : o.text, 0, 0); g.restore();
     });
-    g.fillStyle = '#0A8F87'; g.fillRect(533, 262, 14, 14);
+    g.fillStyle = '#E30A0A'; g.fillRect(533, 262, 14, 14);
     g.fillStyle = '#0E0E0D'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
     g.font = '600 29px Inter'; try { g.letterSpacing = '10px'; } catch (e) {}
     g.fillText("WHAT I'M BECOMING", 545, 335);

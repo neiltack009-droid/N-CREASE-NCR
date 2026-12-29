@@ -224,8 +224,8 @@ class Component extends DCLogic {
       gap: '6px',
       opacity: 1,
       paddingBottom: '4px',
-      borderBottom: isActive ? '1px solid #0A8F87' : '1px solid transparent',
-      color: isActive ? '#0A8F87' : (theme === 'dark' ? '#F5F3EE' : '#0E0E0D'),
+      borderBottom: isActive ? '1px solid #E30A0A' : '1px solid transparent',
+      color: isActive ? '#E30A0A' : (theme === 'dark' ? '#F5F3EE' : '#0E0E0D'),
       transition: 'border-color 0.4s ease'
     };
   }
@@ -313,7 +313,7 @@ class Component extends DCLogic {
     };
 
     var cartBadgeStyle = {
-      background: '#0A8F87',
+      background: '#E30A0A',
       color: '#0E0E0D',
       fontSize: '10px',
       fontWeight: 700,
@@ -339,7 +339,7 @@ class Component extends DCLogic {
       tickerBarStyle: {
         position: 'fixed', top: 0, left: 0, right: 0, zIndex: 1001,
         height: TICKER_H + 'px', overflow: 'hidden', display: 'flex', alignItems: 'center',
-        background: '#0A8F87', cursor: 'pointer',
+        background: '#E30A0A', cursor: 'pointer',
         opacity: revealed ? 1 : 0,
         transform: revealed ? 'translateY(0)' : transformOff,
         pointerEvents: revealed ? 'auto' : 'none',
@@ -357,7 +357,7 @@ class Component extends DCLogic {
       tickerDotStyle: { width: '5px', height: '5px', background: '#000000', display: 'inline-block', flex: '0 0 auto' },
       tickerCloseStyle: {
         position: 'absolute', right: 0, top: 0, height: TICKER_H + 'px', padding: '0 14px 0 22px',
-        border: 'none', background: 'linear-gradient(to right, rgba(10, 143, 135,0), #0A8F87 40%)',
+        border: 'none', background: 'linear-gradient(to right, rgba(227, 10, 10,0), #E30A0A 40%)',
         color: 'rgba(245,243,238,0.75)', fontSize: '15px', lineHeight: 1, cursor: 'pointer'
       },
       shopOpen: this.state.shopOpen,
@@ -447,8 +447,8 @@ class Component extends DCLogic {
       langSwitchStyle: { display: 'flex', alignItems: 'center', gap: '2px', marginLeft: d === 'compact' ? '2px' : '4px', borderLeft: '1px solid ' + (theme === 'dark' ? 'rgba(245,243,238,0.25)' : 'rgba(14,14,13,0.15)'), paddingLeft: d === 'compact' ? 'clamp(10px, 1.6vw, 16px)' : 'clamp(12px, 2vw, 24px)' },
       setLangEn: function () { self.setLang('en'); },
       setLangFr: function () { self.setLang('fr'); },
-      langEnStyle: { background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '11px', fontWeight: 700, letterSpacing: '0.06em', padding: '4px 4px', color: this.state.lang === 'en' ? '#0A8F87' : (theme === 'dark' ? 'rgba(245,243,238,0.55)' : 'rgba(14,14,13,0.45)') },
-      langFrStyle: { background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '11px', fontWeight: 700, letterSpacing: '0.06em', padding: '4px 4px', color: this.state.lang === 'fr' ? '#0A8F87' : (theme === 'dark' ? 'rgba(245,243,238,0.55)' : 'rgba(14,14,13,0.45)') }
+      langEnStyle: { background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '11px', fontWeight: 700, letterSpacing: '0.06em', padding: '4px 4px', color: this.state.lang === 'en' ? '#E30A0A' : (theme === 'dark' ? 'rgba(245,243,238,0.55)' : 'rgba(14,14,13,0.45)') },
+      langFrStyle: { background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '11px', fontWeight: 700, letterSpacing: '0.06em', padding: '4px 4px', color: this.state.lang === 'fr' ? '#E30A0A' : (theme === 'dark' ? 'rgba(245,243,238,0.55)' : 'rgba(14,14,13,0.45)') }
     };
   }
 }

@@ -19,8 +19,8 @@
     html,body{margin:0;background:#F5F3EE;color:#0E0E0D;font-family:'Inter',sans-serif;max-width:100%;}
     *{box-sizing:border-box;}
     input[type="range"]{-webkit-appearance:none;appearance:none;height:2px;background:rgba(14,14,13,0.18);border-radius:0;outline:none;}
-    input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#0A8F87;cursor:pointer;border:none;}
-    input[type="range"]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#0A8F87;cursor:pointer;border:none;}
+    input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#E30A0A;cursor:pointer;border:none;}
+    input[type="range"]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#E30A0A;cursor:pointer;border:none;}
     @keyframes sfFade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
   </style>
 </helmet>
@@ -45,7 +45,7 @@
     <sc-if value="{{ showProgress }}" hint-placeholder-val="{{ false }}">
       <div style="padding:0 24px 4px;">
         <div style="height:2px;background:rgba(14,14,13,0.12);width:100%;">
-          <div style="height:2px;background:#0A8F87;transition:width 0.4s ease;width:{{ progressPct }}%;"></div>
+          <div style="height:2px;background:#E30A0A;transition:width 0.4s ease;width:{{ progressPct }}%;"></div>
         </div>
       </div>
     </sc-if>
@@ -54,7 +54,7 @@
 
       <sc-if value="{{ isStep0 }}" hint-placeholder-val="{{ true }}">
         <div style="display:flex;flex-direction:column;gap:20px;animation:sfFade 0.4s ease;">
-          <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#0A8F87;font-weight:600;">{{ introEyebrow }}</div>
+          <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#E30A0A;font-weight:600;">{{ introEyebrow }}</div>
           <h1 style="font-family:'Anton',sans-serif;font-style:italic;font-weight:400;font-size:36px;margin:0;line-height:1.1;">Find your<br/>Best Fit</h1>
           <p style="font-size:15px;line-height:1.7;color:rgba(14,14,13,0.7);margin:0;">{{ T_introBody }}</p>
 
@@ -195,7 +195,7 @@
             </div>
           </div>
           <sc-if value="{{ isBoxyProduct }}" hint-placeholder-val="{{ false }}">
-            <div style="background:#EDEAE2;border-left:3px solid #0A8F87;padding:14px 16px;font-size:12.5px;line-height:1.6;color:rgba(14,14,13,0.8);">{{ T_oversizedNote }}</div>
+            <div style="background:#EDEAE2;border-left:3px solid #E30A0A;padding:14px 16px;font-size:12.5px;line-height:1.6;color:rgba(14,14,13,0.8);">{{ T_oversizedNote }}</div>
           </sc-if>
           <button onClick="{{ showResult }}" style="margin-top:4px;padding:16px 24px;background:#0E0E0D;color:#F5F3EE;border:none;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;cursor:pointer;">{{ T_showFitLabel }}</button>
         </div>
@@ -203,7 +203,7 @@
 
       <sc-if value="{{ isStep7 }}" hint-placeholder-val="{{ false }}">
         <div style="display:flex;flex-direction:column;gap:32px;animation:sfFade 0.4s ease;">
-          <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#0A8F87;font-weight:600;">{{ T_yourBestFit }}</div>
+          <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#E30A0A;font-weight:600;">{{ T_yourBestFit }}</div>
 
           <div style="display:flex;flex-direction:column;gap:10px;">
             <div style="display:flex;align-items:baseline;justify-content:space-between;">
@@ -234,8 +234,8 @@
           </sc-if>
 
           <sc-if value="{{ isOversizedProduct }}" hint-placeholder-val="{{ false }}">
-            <div style="display:flex;flex-direction:column;gap:4px;border-left:3px solid #0A8F87;padding:2px 0 2px 14px;">
-              <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#0A8F87;">{{ T_oversizedTitle }}</div>
+            <div style="display:flex;flex-direction:column;gap:4px;border-left:3px solid #E30A0A;padding:2px 0 2px 14px;">
+              <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#E30A0A;">{{ T_oversizedTitle }}</div>
               <div style="font-size:12.5px;line-height:1.6;color:rgba(14,14,13,0.7);">{{ T_oversizedNote }}</div>
             </div>
           </sc-if>
@@ -294,7 +294,7 @@
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 460, &quot;height&quot;: 780}, &quot;accentColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#0A8F87&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#0A8F87&quot;, &quot;#0E0E0D&quot;, &quot;#5B8C6A&quot;]}, &quot;confidenceColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#5B8C6A&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#5B8C6A&quot;, &quot;#0A8F87&quot;, &quot;#0E0E0D&quot;]}, &quot;skipAgeStep&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sizing logic&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 460, &quot;height&quot;: 780}, &quot;accentColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#E30A0A&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#E30A0A&quot;, &quot;#0E0E0D&quot;, &quot;#5B8C6A&quot;]}, &quot;confidenceColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#5B8C6A&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#5B8C6A&quot;, &quot;#E30A0A&quot;, &quot;#0E0E0D&quot;]}, &quot;skipAgeStep&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sizing logic&quot;}}">
 const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 
 // Reference bodies and the two fallbacks for products that carry no chart.
@@ -1036,11 +1036,11 @@ class Component extends DCLogic {
 
   renderVals() {
     var st = this.state;
-    var accent = this.props.accentColor || '#0A8F87';
+    var accent = this.props.accentColor || '#E30A0A';
     var confColor = this.props.confidenceColor || '#5B8C6A';
     var lightBorder = '1px solid rgba(14,14,13,0.15)';
     var selBorder = '2px solid ' + accent;
-    var selBg = 'rgba(10, 143, 135,0.06)';
+    var selBg = 'rgba(227, 10, 10,0.06)';
     var res = st.result || { primarySize: '—', primaryPct: 0, secondarySize: '—', secondaryPct: 0, explanation: '', primaryChart: null, secondaryChart: null, primarySoldOut: false, alternative: null, cappedAtTop: false, lengthRec: null, lengths: [] };
     var buySize = res.primarySize;
     var productHref = st.productId ? ('/product?p=' + encodeURIComponent(st.productId)) : '';

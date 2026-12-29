@@ -73,8 +73,8 @@
         </div>
         <sc-if value="{{ hasDiscount }}" hint-placeholder-val="{{ false }}">
           <div style="display:flex;justify-content:space-between;align-items:center;">
-            <div style="font-size:14px;color:#0A8F87;">{{ discountLabel }}</div>
-            <div style="font-size:15px;font-weight:600;color:#0A8F87;">{{ discountAmount }}</div>
+            <div style="font-size:14px;color:#E30A0A;">{{ discountLabel }}</div>
+            <div style="font-size:15px;font-weight:600;color:#E30A0A;">{{ discountAmount }}</div>
           </div>
         </sc-if>
         <div style="display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid rgba(14,14,13,0.1);">
@@ -84,7 +84,7 @@
         <div style="font-size:11px;color:rgba(14,14,13,0.45);line-height:1.6;">{{ T_taxNote }}</div>
       </div>
 
-      <a data-checkout-btn="1" href="{{ checkoutUrl }}" target="{{ checkoutTarget }}" rel="noopener" style="display:block;text-align:center;margin-top:20px;padding:18px 40px;background:#0A8F87;color:#FFFFFF;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:700;transition:opacity 0.3s ease;" style-hover="opacity:0.85;">{{ T_checkout }}</a>
+      <a data-checkout-btn="1" href="{{ checkoutUrl }}" target="{{ checkoutTarget }}" rel="noopener" style="display:block;text-align:center;margin-top:20px;padding:18px 40px;background:#E30A0A;color:#FFFFFF;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:700;transition:opacity 0.3s ease;" style-hover="opacity:0.85;">{{ T_checkout }}</a>
 
       <div style="display:flex;justify-content:center;align-items:center;gap:24px;margin-top:18px;flex-wrap:wrap;">
         <a href="/shop" style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(14,14,13,0.5);text-decoration:underline;min-height:38px;display:flex;align-items:center;" style-hover="color:#0E0E0D;">{{ T_continue }}</a>
