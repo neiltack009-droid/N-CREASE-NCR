@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <title>Legal &amp; Compliance — N-CREASE</title>
   <meta name="description" content="N-CREASE terms and conditions, EU right of withdrawal, returns, GDPR privacy policy and cookie policy.">
-  <link rel="canonical" href="https://n-crease-ncr.vercel.app/legal">
+  <link rel="canonical" href="https://n-crease-ncr.vercel.app/legal"><meta property="og:url" content="https://n-crease-ncr.vercel.app/legal"><meta property="og:title" content="Legal &amp; Compliance — N-CREASE"><meta name="twitter:title" content="Legal &amp; Compliance — N-CREASE">
   <meta name="robots" content="index, follow">
   <style>
     html,body{margin:0;background:#F5F3EE;color:#0E0E0D;font-family:'Inter',sans-serif;overflow-x:hidden;max-width:100%;}
@@ -124,8 +124,8 @@ class Component extends DCLogic {
     h7: { en: '6. Dispute Resolution', fr: '6. Résolution des litiges' },
     disputeBody1: { en: 'The European Commission provides an Online Dispute Resolution (ODR) platform for consumers at', fr: 'La Commission européenne met à disposition des consommateurs une plateforme de règlement en ligne des litiges (RLL) à l’adresse' },
     disputeBody2: { en: 'We are not obliged to, and do not, participate in alternative dispute resolution proceedings before a consumer arbitration board.', fr: 'Nous ne sommes pas tenus de participer, et ne participons pas, à une procédure de règlement extrajudiciaire des litiges devant une commission d’arbitrage de consommation.' },
-    lastUpdated: { en: 'Last updated: August 2026. This page is a placeholder template and must be reviewed by a qualified lawyer before publishing, with the bracketed company details completed.',
-      fr: 'Dernière mise à jour : août 2026. Cette page est un modèle et doit être relue par un juriste qualifié avant publication, après complétion des informations entre crochets.' }
+    lastUpdated: { en: 'Last updated: August 2026. Questions about these terms: contact us using the details on this page.',
+      fr: 'Dernière mise à jour : août 2026. Des questions sur ces conditions : contactez-nous via les coordonnées de cette page.' }
   };
   getLang() { try { return sessionStorage.getItem('ncrease-lang') || 'en'; } catch (e) { return 'en'; } }
   s(key) { return (this.STRINGS[key] || {})[this.state.lang] || (this.STRINGS[key] || {}).en || key; }
