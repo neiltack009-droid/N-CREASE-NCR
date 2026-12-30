@@ -12,7 +12,7 @@
 export const SUPABASE_URL = 'https://kjywksktfscriptorqyf.supabase.co';
 export const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtqeXdrc2t0ZnNjcmlwdG9ycXlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA5NDUyNzIsImV4cCI6MjEwNjUyMTI3Mn0.sXUuQhBkSStzWlh5Bi8ZkCGNYEZVzrEiMWlpZyQOIwk';
 export const EDGE_FUNCTION_BASE = ''; // e.g. 'https://YOUR-PROJECT.supabase.co/functions/v1'
-export const SITE_URL = ''; // e.g. 'https://n-crease.com' — your live site root
+export const SITE_URL = ''; // e.g. 'https://n-crease-ncr.vercel.app' — your live site root
 
 let _client = null;
 let _clientPromise = null;
