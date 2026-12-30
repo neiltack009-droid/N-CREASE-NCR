@@ -45,12 +45,12 @@
       </sc-if>
     </sc-if>
     <div style="{{ linksRowStyle }}">
-      <a href="/shop?category=all" style="{{ shopStyle }}"><span>Shop</span></a>
+      <a href="/shop?category=all" style="{{ shopStyle }}"><span>{{ T_shop }}</span></a>
       <a href="/lookbook" style="{{ lookbookStyle }}"><span>Lookbook</span></a>
-      <a href="/becoming" style="{{ becomingStyle }}"><span>The Wall</span></a>
-      <a href="/about" style="{{ aboutStyle }}"><span>About</span></a>
+      <a href="/becoming" style="{{ becomingStyle }}"><span>{{ T_wall }}</span></a>
+      <a href="/about" style="{{ aboutStyle }}"><span>{{ T_about }}</span></a>
       <a href="/cart" style="{{ cartStyle }}">
-        <span>Cart</span>
+        <span>{{ T_cart }}</span>
         <sc-if value="{{ hasCartCount }}" hint-placeholder-val="{{ false }}">
           <span style="{{ cartBadgeStyle }}">{{ cartCount }}</span>
         </sc-if>
@@ -396,7 +396,7 @@ class Component extends DCLogic {
         });
         var items = [{ label: self.state.lang === 'fr' ? 'Boutique' : 'Shop', href: '/shop', style: base, target: '_self' }];
         items.push({ label: 'Lookbook', href: '/lookbook', style: base, target: '_self' });
-        items.push({ label: 'The Wall', href: '/becoming', style: base, target: '_self' });
+        items.push({ label: self.state.lang === 'fr' ? 'Le Mur' : 'The Wall', href: '/becoming', style: base, target: '_self' });
         items.push({ label: self.state.lang === 'fr' ? 'À propos' : 'About', href: '/about', style: base, target: '_self' });
         items.push({ label: (self.state.lang === 'fr' ? 'Panier' : 'Cart') + (self.state.cartCount > 0 ? ' (' + self.state.cartCount + ')' : ''), href: '/cart', style: base, target: '_self' });
         return items;
@@ -409,7 +409,7 @@ class Component extends DCLogic {
       // directly, so it no longer has to leave the page.
       accountUrl: '/account',
       accountStyle: this.linkStyle('account'),
-      T_account: this.state.lang === 'fr' ? 'Compte' : 'Account',
+      T_account: this.state.lang === 'fr' ? 'Compte' : 'Account', T_shop: this.state.lang === 'fr' ? 'Boutique' : 'Shop', T_wall: this.state.lang === 'fr' ? 'Le Mur' : 'The Wall', T_about: this.state.lang === 'fr' ? 'À propos' : 'About', T_cart: this.state.lang === 'fr' ? 'Panier' : 'Cart',
       shopMenuStyle: {
         position: 'absolute', top: 'calc(100% + 6px)', left: '-18px', minWidth: '190px',
         display: 'flex', flexDirection: 'column',
