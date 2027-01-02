@@ -78,7 +78,7 @@
           <sc-if value="{{ productTagline }}" hint-placeholder-val="{{ false }}">
             <p style="font-size:16px;color:rgba(14,14,13,0.65);max-width:420px;line-height:1.6;margin:0;">{{ productTagline }}</p>
           </sc-if>
-          <div style="font-size:17px;font-weight:600;">{{ productPrice }}</div>
+          <div style="font-size:17px;font-weight:600;display:flex;gap:10px;align-items:baseline;"><span>{{ productPrice }}</span><sc-if value="{{ hasCompare }}" hint-placeholder-val="{{ false }}"><span style="font-size:14px;font-weight:400;color:rgba(14,14,13,0.45);text-decoration:line-through;">{{ productComparePrice }}</span></sc-if></div>
 
           <div style="border:1px solid rgba(227, 10, 10,0.25);background:#FFFFFF;padding:16px 18px;display:flex;flex-direction:column;gap:10px;">
             <sc-if value="{{ hasColorOptions }}" hint-placeholder-val="{{ false }}">
@@ -895,13 +895,13 @@ class Component extends DCLogic {
     var effectiveSoldOut = hasSp ? !sp.availableForSale : false;
 
     var variants = hasSp ? (sp.variants || []) : [];
-    var minAmt = null;
+    var minAmt = null; var compareAmt = null;
     variants.forEach(function (v) {
       var amt = parseFloat(v.priceV2 ? v.priceV2.amount : (v.price ? v.price.amount : 0));
-      if (minAmt === null || amt < minAmt) minAmt = amt;
+      var cmp = parseFloat(v.compareAtPriceV2 ? v.compareAtPriceV2.amount : (v.compareAtPrice ? (v.compareAtPrice.amount || v.compareAtPrice) : 0)); if (minAmt === null || amt < minAmt) { minAmt = amt; compareAmt = cmp; }
     });
     if (minAmt === null) minAmt = 0;
-    var priceStr = hasSp ? ('\u20ac' + minAmt.toFixed(2).replace('.', ',')) : '';
+    var priceStr = hasSp ? ('\u20ac' + minAmt.toFixed(2).replace('.', ',')) : ''; var compareStr = (compareAmt > minAmt) ? ('\u20ac' + compareAmt.toFixed(2).replace('.', ',')) : '';
 
     var images = hasSp ? (sp.images || []) : [];
     var processedImgs = this.state.processedImages || [];
@@ -1094,7 +1094,7 @@ class Component extends DCLogic {
       },
       productName: hasSp ? sp.title : '',
       productTagline: tagline,
-      productPrice: priceStr,
+      productPrice: priceStr, productComparePrice: compareStr, hasCompare: !!compareStr,
       productBullets: bullets,
       bulletsAvailable: bullets.length > 0,
 
