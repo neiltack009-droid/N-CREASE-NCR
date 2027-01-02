@@ -109,7 +109,7 @@
             </div>
             <div style="display:flex;flex-direction:column;gap:4px;">
               <h4 style="font-size:14px;font-weight:600;margin:0;color:#0E0E0D;text-transform:uppercase;letter-spacing:0.02em;">{{ p.name }}</h4>
-              <div style="font-size:14px;color:rgba(14,14,13,0.75);">{{ p.price }}</div>
+              <div style="font-size:14px;color:rgba(14,14,13,0.75);display:flex;gap:8px;align-items:baseline;"><span>{{ p.price }}</span><sc-if value="{{ p.hasCompare }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;color:rgba(14,14,13,0.45);text-decoration:line-through;">{{ p.comparePrice }}</span></sc-if></div>
             </div>
           </a>
         </sc-for>
@@ -253,10 +253,10 @@ class Component extends DCLogic {
 
   mapProduct(p) {
     var variants = p.variants || [];
-    var minAmt = null;
+    var minAmt = null; var compareAmt = null;
     variants.forEach(function (v) {
       var amt = parseFloat(v.priceV2 ? v.priceV2.amount : (v.price ? v.price.amount : 0));
-      if (minAmt === null || amt < minAmt) minAmt = amt;
+      var cmp = parseFloat(v.compareAtPriceV2 ? v.compareAtPriceV2.amount : (v.compareAtPrice ? (v.compareAtPrice.amount || v.compareAtPrice) : 0)); if (minAmt === null || amt < minAmt) { minAmt = amt; compareAmt = cmp; }
     });
     if (minAmt === null) minAmt = 0;
     var images = p.images || [];
@@ -268,7 +268,7 @@ class Component extends DCLogic {
       genders: this.gendersOf(p),
       href: '/product?p=' + encodeURIComponent(p.handle),
       name: p.title,
-      price: '\u20ac' + minAmt.toFixed(2).replace('.', ',') + ' EUR',
+      price: '\u20ac' + minAmt.toFixed(2).replace('.', ',') + ' EUR', comparePrice: (compareAmt > minAmt ? '\u20ac' + compareAmt.toFixed(2).replace('.', ',') + ' EUR' : ''), hasCompare: compareAmt > minAmt,
       soldOut: !p.availableForSale,
       imgId: 'shop-' + p.handle,
       imgId2: 'shop-' + p.handle + '__hover',
